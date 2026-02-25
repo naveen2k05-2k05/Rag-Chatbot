@@ -32,4 +32,4 @@ User Query → Embedding → FAISS Retrieval → LLM → Grounded Answer
 - Hybrid search (BM25 + vector)
 - Reranking model
 - Document citations
-- Cloud deployment
+- Cloud deployment.
